@@ -1,0 +1,1 @@
+Horses become Zombie Horses when struck by Lightning.
