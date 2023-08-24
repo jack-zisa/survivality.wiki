@@ -1,0 +1,1 @@
+Sheep can rarely spawn with any color wool, at the same rate as Pink colored Sheep.
