@@ -1,0 +1,1 @@
+A brand new world can spawn you in any biome.
