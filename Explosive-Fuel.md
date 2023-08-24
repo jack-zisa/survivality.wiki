@@ -1,0 +1,1 @@
+Gunpowder and Tnt can be used as Furnace Fuel, but have a chance of exploding.
