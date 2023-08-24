@@ -1,0 +1,1 @@
+Cacti items are not destroyed by Cactus blocks.
