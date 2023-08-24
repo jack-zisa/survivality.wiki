@@ -1,0 +1,1 @@
+A brand new world can start at any time of day.
