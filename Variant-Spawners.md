@@ -1,0 +1,1 @@
+Dungeon Spawners are affected by their biome. In Deserts, Zombie Spawners become Husk Spawners. In cold biomes, Skeleton Spawners become Stray Spawners. In Oceans, Zombie Spawners become Drowned Spawners.
