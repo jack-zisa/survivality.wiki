@@ -1,0 +1,1 @@
+Players drop a higher amount of experience on death, instead of the 7 level limit.
