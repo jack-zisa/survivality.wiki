@@ -1,0 +1,1 @@
+Creepers' fuses light when exploded by other Creepers.
