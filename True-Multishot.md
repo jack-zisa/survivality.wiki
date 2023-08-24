@@ -1,0 +1,1 @@
+Multishot has more levels each with more arrows.
