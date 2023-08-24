@@ -1,0 +1,1 @@
+Potions now stack to 16.
