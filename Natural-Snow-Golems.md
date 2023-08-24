@@ -1,0 +1,1 @@
+Snow Golems spawn naturally in Ice Spikes biomes.
