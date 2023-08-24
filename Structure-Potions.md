@@ -1,0 +1,1 @@
+Some structures with loot chests now have potions in them. Abandoned Mineshafts have Night Vision potions, and Shipwrecks have Water Breathing Potions.
