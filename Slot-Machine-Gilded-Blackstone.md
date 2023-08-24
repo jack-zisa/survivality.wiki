@@ -1,0 +1,1 @@
+Gilded Blackstone drops Gold Nuggets when mined, but also has a smaller chance to drop Gold Ingots or Blocks.
