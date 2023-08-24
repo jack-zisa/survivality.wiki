@@ -1,0 +1,1 @@
+Budding Amethyst is slightly harder to mine.
