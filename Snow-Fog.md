@@ -1,0 +1,1 @@
+In certain cold biomes when it snows, a dense fog will appear.
