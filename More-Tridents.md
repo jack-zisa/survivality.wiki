@@ -1,0 +1,1 @@
+Tridents are a much more common drop from Trident-wielding Drowned.
