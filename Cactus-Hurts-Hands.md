@@ -1,0 +1,1 @@
+Mining Cactus with a bare hand will damage you on the first tick.
