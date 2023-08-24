@@ -1,0 +1,1 @@
+Slimes can spawn one size larger.
