@@ -1,0 +1,1 @@
+Boats will not collide with Waterlilies, but will still destroy them. This makes it much easier to traverse Swamps and Mangrove Swamps.
