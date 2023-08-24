@@ -1,0 +1,1 @@
+If Lightning strikes Sand, it turns into Glass.
