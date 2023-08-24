@@ -1,0 +1,1 @@
+Signs will not open their edit Gui when placed.
