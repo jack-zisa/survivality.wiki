@@ -1,0 +1,1 @@
+Vehicles (Minecarts, Boats, Horses, etc) can be boosted with Firework Rockets.
