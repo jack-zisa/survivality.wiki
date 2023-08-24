@@ -1,0 +1,1 @@
+Polar Bears have a low chance of spawning with a Stray rider. On April Fool's Day, the Polar Bear will ride the Stray.
