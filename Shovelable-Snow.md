@@ -1,0 +1,1 @@
+Snow Layers can be lowered by right-clicking with a Shovel.
