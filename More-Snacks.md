@@ -1,0 +1,1 @@
+Glow Berries, Sweet Berries, and Cookies are eaten faster.
