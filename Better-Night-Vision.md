@@ -1,0 +1,1 @@
+Night Vision is affected by its amplifier.
