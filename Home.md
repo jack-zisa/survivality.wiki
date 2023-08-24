@@ -27,7 +27,7 @@ Welcome to the Survivality wiki!
 [Unbound /enchant](https://github.com/jack-zisa/survivality/wiki/Unbound-Enchant)  
 [Tall Cactus](https://github.com/jack-zisa/survivality/wiki/Tall-Cactus)  
 [Tall Sugar Cane](https://github.com/jack-zisa/survivality/wiki/Tall-Sugar-Cane)  
-[Fertilizable Growth](https://github.com/jack-zisa/survivality/wiki/Fertilizable-Growth)  
+[Fertilizable Dirt](https://github.com/jack-zisa/survivality/wiki/Fertilizable-Dirt)  
 [Explosive Fuel](https://github.com/jack-zisa/survivality/wiki/Explosive-Fuel)  
 [Snow Fog](https://github.com/jack-zisa/survivality/wiki/Snow-Fog)  
 [Stackable Potions](https://github.com/jack-zisa/survivality/wiki/Stackable-Potions)  
