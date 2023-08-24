@@ -1,0 +1,1 @@
+The /enchant command is not limited by an enchantment's max level.
